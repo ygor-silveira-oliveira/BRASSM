@@ -9,6 +9,12 @@ export function initHistoryCarousel() {
     { file: 'carousel2.jpeg', alt: 'Four conference attendees posing with NASSM 2023 Montreal signs and a Canadian flag' },
     { file: 'carousel3.jpeg', alt: 'Two Brazilian supporters together at a football stadium' },
     { file: 'carousel4.jpeg', alt: 'Two conference attendees holding a Brazilian flag on stage' },
+    { file: 'carousel5.jpeg', alt: 'Two SRLA conference attendees smiling in a meeting room' },
+    { file: 'carousel6.jpeg', alt: 'Two conference attendees smiling in a selfie' },
+    { file: 'carousel7.jpeg', alt: 'Two attendees in front of a colorful Women With Drive event backdrop' },
+    { file: 'carousel8.jpeg', alt: 'Two visitors with a South Carolina basketball player and the team mascot in an arena' },
+    { file: 'carousel9.jpeg', alt: 'Presenter speaking beside a slide about intersectionality in sport' },
+    { file: 'carousel10.jpeg', alt: 'Two presenters sharing a timeline of women in sport with a conference audience' },
   ].map((slide) => {
     const photo = new Image();
     photo.src = `/assets/images/carousel/${slide.file}`;
