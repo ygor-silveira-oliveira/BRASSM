@@ -1,5 +1,5 @@
 import { members } from '../data/members.js';
-import { initBoardMotion } from './board-motion.js';
+import { initBoardMotion, initBoardScrollCue } from './board-motion.js';
 
 /** Copia o e-mail ao clicar; o href mailto: continua abrindo o programa de e-mail. */
 function initEmailLink(card, member) {
@@ -77,4 +77,5 @@ export function initBoardMembers() {
 
   list.replaceChildren(fragment);
   initBoardMotion();
+  initBoardScrollCue();
 }

@@ -27,27 +27,31 @@
   <link rel="stylesheet" href="/css/responsive.css">
   <script type="module" src="/js/main.js"></script>
 </head>
-<body>
+<body class="soon-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="include-header" data-include="/components/header.html"></div>
 
   <main id="main">
-    <div class="page">
-      <section class="page__hero">
-        <div class="container">
-          <p class="page__kicker">Initiatives</p>
-          <h1>Research &amp; Teaching Expertise</h1>
-          <p class="page__intro">Information about Research &amp; Teaching Expertise at BRASSM.</p>
+    <section class="soon" aria-labelledby="soon-title">
+      <div class="container soon__inner">
+        <div class="soon__mark" aria-hidden="true">
+          <svg class="soon__ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56"/></svg>
+          <svg class="soon__icon" viewBox="0 0 24 24"><path d="M3 5a2 2 0 0 1 2-2h6v18H5a2 2 0 0 1-2-2z"/><path d="M21 5a2 2 0 0 0-2-2h-6v18h6a2 2 0 0 0 2-2z"/></svg>
         </div>
-      </section>
-      <section class="page__content">
-        <div class="container">
-          <div class="page__column">
-            <p>Content will be available soon.</p>
-          </div>
+        <p class="soon__kicker">Initiatives</p>
+        <h1 id="soon-title">Research &amp; Teaching Expertise</h1>
+        <p class="soon__status"><span class="soon__dot" aria-hidden="true"></span>Coming soon</p>
+        <p class="soon__text">This page is under construction. We're preparing this content to share with the BRASSM community.</p>
+        <p class="soon__line">A directory of our members' research and teaching expertise is on its way.</p>
+        <div class="soon__actions">
+          <a class="soon__btn soon__btn--solid" href="/">Back to Home</a>
+          <a class="soon__btn soon__btn--ghost" href="/membership">Become a member</a>
         </div>
-      </section>
-    </div>
+        <p class="soon__follow">Want to know when it's live? Follow us on
+          <a href="https://instagram.com/brassm2025" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a> and
+          <a href="https://www.linkedin.com/company/brazilian-scholars-for-sport-management/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+    </section>
   </main>
 
   <div data-include="/components/footer.html"></div>

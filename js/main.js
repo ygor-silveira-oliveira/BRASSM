@@ -5,8 +5,11 @@ import { initFooter } from './components/footer.js';
 import { initBoardMembers } from './components/board-members.js';
 import { initHomeSections } from './components/home-sections.js';
 import { initHomeMotion } from './components/home-motion.js';
-import { initHistoryMotion } from './components/history-motion.js';
+import { initHistoryMotion, initHistoryScrollCue } from './components/history-motion.js';
 import { initHistoryCarousel } from './components/history-carousel.js';
+import { initAgmCountdown } from './components/agm-countdown.js';
+import { initGuideFinder } from './components/guide-finder.js';
+import { initMembershipLightbox } from './components/membership-lightbox.js';
 
 async function init() {
   // 1. Injeta header, footer e seções (todos os fetch rodam em paralelo)
@@ -19,7 +22,11 @@ async function init() {
   initHomeSections();
   initHomeMotion();
   initHistoryMotion();
+  initHistoryScrollCue();
   initHistoryCarousel();
+  initAgmCountdown();
+  initGuideFinder();
+  initMembershipLightbox();
 
   // 3. Métricas (somente em produção)
   loadAnalytics();

@@ -1,5 +1,8 @@
 /* Design tokens — migrado de app/globals.css (:root) */
 :root {
+  /* Tamanho dos títulos principais (h1) das páginas internas; o mesmo do "Our History". */
+  --page-title-size: clamp(2.75rem, 5.4vw, 5rem);
+
   /* Primary Colors */
   --color-primary: #208f11;
   --color-primary-dark: #0d1b0afb;

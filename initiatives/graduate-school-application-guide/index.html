@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Graduate School Application Guide – BRASSM</title>
-  <meta name="description" content="Information about Graduate School Application Guide at BRASSM.">
+  <meta name="description" content="The BRASSM guide for Brazilians applying to master's and PhD programs in sport management, kinesiology, and related fields in the United States and Canada.">
   <meta name="theme-color" content="#1e3a8a">
   <meta name="color-scheme" content="light">
 
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BRASSM">
   <meta property="og:title" content="Graduate School Application Guide – BRASSM">
-  <meta property="og:description" content="Information about Graduate School Application Guide at BRASSM.">
+  <meta property="og:description" content="A practical guide for Brazilians applying to graduate programs in sport and related fields in the United States and Canada.">
   <meta property="og:image" content="https://brassm.org/assets/images/hero/hero-main.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -27,26 +27,144 @@
   <link rel="stylesheet" href="/css/responsive.css">
   <script type="module" src="/js/main.js"></script>
 </head>
-<body>
+<body class="guide-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="include-header" data-include="/components/header.html"></div>
 
   <main id="main">
     <div class="page">
-      <section class="page__hero">
-        <div class="container">
-          <p class="page__kicker">Initiatives</p>
-          <h1>Graduate School Application Guide</h1>
-          <p class="page__intro">Information about Graduate School Application Guide at BRASSM.</p>
-        </div>
-      </section>
-      <section class="page__content">
-        <div class="container">
-          <div class="page__column">
-            <p>Content will be available soon.</p>
+
+      <!-- 1. Abertura centralizada com a rota Brasil → EUA / Canadá -->
+      <section class="guide-hero" aria-labelledby="guide-title">
+        <div class="container guide-hero__inner">
+          <p class="page__kicker">Initiatives · Graduate School Application Guide</p>
+          <h1 id="guide-title">From Brazil to grad school.</h1>
+          <p class="guide-hero__intro">A practical, step-by-step guide for Brazilians applying to master’s and PhD programs in sport management, kinesiology, physical education, and related fields in the United States and Canada.</p>
+          <div class="guide-hero__actions">
+            <a class="guide-btn guide-btn--solid" href="#guide-download">Get the free guide</a>
+            <a class="guide-btn guide-btn--ghost" href="#guide-finder">Find your field <span aria-hidden="true">&darr;</span></a>
+          </div>
+
+          <div class="guide-route" aria-hidden="true">
+            <svg class="guide-route__path" viewBox="0 0 1000 170" preserveAspectRatio="none" fill="none">
+              <path d="M70 140 C 330 -20, 620 -30, 930 25" stroke="currentColor" stroke-width="2" stroke-dasharray="7 9" stroke-linecap="round"/>
+              <path d="M70 140 C 360 60, 640 110, 930 150" stroke="currentColor" stroke-width="2" stroke-dasharray="7 9" stroke-linecap="round"/>
+            </svg>
+            <span class="guide-route__stop guide-route__stop--from"><b>BR</b><span class="guide-route__name">Brazil</span></span>
+            <span class="guide-route__stop guide-route__stop--ca"><b>CA</b><span class="guide-route__name">Canada</span></span>
+            <span class="guide-route__stop guide-route__stop--us"><b>US</b><span class="guide-route__name">United States</span></span>
           </div>
         </div>
       </section>
+
+      <!-- 2. Descubra sua área: seletor interativo (js/components/guide-finder.js) -->
+      <section class="guide-finder" id="guide-finder" aria-labelledby="guide-finder-title">
+        <div class="container guide-finder__grid">
+          <div class="guide-finder__copy">
+            <p class="page__kicker">Start here</p>
+            <h2 id="guide-finder-title">Your field may go by another name.</h2>
+            <p>In Brazil, many of us come from <em>Educação Física</em>, a broad field covering movement, exercise, sport, teaching, and management. In the United States and Canada, these areas are more segmented. Pick what interests you and see where to look.</p>
+          </div>
+          <div class="guide-finder__tool">
+            <p class="guide-finder__prompt" id="guide-finder-prompt">I’m interested in…</p>
+            <div class="guide-finder__options" role="group" aria-labelledby="guide-finder-prompt">
+              <button type="button" class="guide-finder__chip" aria-pressed="true" data-field="Sport Management" data-note="Marketing, sponsorship, fan engagement, branding, and consumer behavior.">Sport marketing</button>
+              <button type="button" class="guide-finder__chip" aria-pressed="false" data-field="Exercise Physiology · Kinesiology" data-note="Human movement, exercise, and performance research.">Physiology</button>
+              <button type="button" class="guide-finder__chip" aria-pressed="false" data-field="Physical Education Teacher Education" data-note="In North America, “Physical Education” usually means K–12 school teaching.">School teaching</button>
+              <button type="button" class="guide-finder__chip" aria-pressed="false" data-field="Sport Sociology · Sociocultural Studies" data-note="Race, gender, identity, globalization, and Sport for Development and Peace.">Sport &amp; society</button>
+              <button type="button" class="guide-finder__chip" aria-pressed="false" data-field="Sport Management · Finance &amp; Economics" data-note="Revenue, budgets, facilities, and the economic impact of teams and events.">Sport finance</button>
+              <button type="button" class="guide-finder__chip" aria-pressed="false" data-field="Sport Communication" data-note="Media, journalism, public relations, social media, and athlete brands.">Media &amp; communication</button>
+            </div>
+            <div class="guide-finder__result" aria-live="polite">
+              <p class="guide-finder__label">Look for programs in</p>
+              <p class="guide-finder__field" data-guide-field>Sport Management</p>
+              <p class="guide-finder__note" data-guide-note>Marketing, sponsorship, fan engagement, branding, and consumer behavior.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Sumário em estilo de livro (páginas do PDF) -->
+      <section class="guide-contents" id="guide-overview" aria-labelledby="guide-contents-title">
+        <div class="container guide-contents__grid">
+          <div class="guide-contents__heading">
+            <p class="page__kicker">Inside the guide</p>
+            <h2 id="guide-contents-title">Fourteen chapters, one application.</h2>
+            <p>From your first search to comparing offers, with checklists, templates, and a glossary along the way.</p>
+            <p class="guide-contents__tip"><strong>Good to know:</strong> being admitted doesn’t always mean being funded. Chapter 4 explains assistantships, stipends, and tuition waivers.</p>
+          </div>
+          <ol class="guide-contents__list">
+            <li><span class="guide-contents__title">Understanding grad school in the U.S. &amp; Canada</span><span class="guide-contents__page">6</span></li>
+            <li><span class="guide-contents__title">Researching programs &amp; areas of interest</span><span class="guide-contents__page">6</span></li>
+            <li><span class="guide-contents__title">Choosing programs &amp; universities</span><span class="guide-contents__page">7</span></li>
+            <li><span class="guide-contents__title">Funding &amp; costs</span><span class="guide-contents__page">8</span></li>
+            <li><span class="guide-contents__title">First contact with faculty</span><span class="guide-contents__page">9</span></li>
+            <li><span class="guide-contents__title">Conversations with potential advisors</span><span class="guide-contents__page">9</span></li>
+            <li><span class="guide-contents__title">Preparing your documents</span><span class="guide-contents__page">10</span></li>
+            <li><span class="guide-contents__title">English proficiency &amp; standardized tests</span><span class="guide-contents__page">12</span></li>
+            <li><span class="guide-contents__title">Completing the application</span><span class="guide-contents__page">13</span></li>
+            <li><span class="guide-contents__title">After submitting &amp; comparing offers</span><span class="guide-contents__page">13</span></li>
+            <li><span class="guide-contents__title">Suggested timeline</span><span class="guide-contents__page">14</span></li>
+            <li><span class="guide-contents__title">Final application checklist</span><span class="guide-contents__page">15</span></li>
+            <li><span class="guide-contents__title">Glossary &amp; useful resources</span><span class="guide-contents__page">16</span></li>
+            <li><span class="guide-contents__title">Sources &amp; BRASSM contact</span><span class="guide-contents__page">17</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 4. Linha do tempo vertical em contagem regressiva -->
+      <section class="guide-countdown" aria-labelledby="guide-countdown-title">
+        <div class="container guide-countdown__grid">
+          <div class="guide-countdown__heading">
+            <p class="page__kicker">Plan ahead</p>
+            <h2 id="guide-countdown-title">Start earlier than you think.</h2>
+            <p>For fall entry, many deadlines fall in November or December of the previous year, especially for PhD programs and funding.</p>
+          </div>
+          <ol class="guide-countdown__steps">
+            <li><span class="guide-countdown__months">18<small>–12 mo</small></span><p>Define your interests, research terminology, and map universities.</p></li>
+            <li><span class="guide-countdown__months">12<small>–9 mo</small></span><p>Refine your list, research faculty, and start English tests if needed.</p></li>
+            <li><span class="guide-countdown__months">9<small>–6 mo</small></span><p>Contact faculty, draft your statement of purpose, and check funding.</p></li>
+            <li><span class="guide-countdown__months">6<small>–3 mo</small></span><p>Finalize your list, tailor each statement, and confirm your letters.</p></li>
+            <li><span class="guide-countdown__months">3<small>–1 mo</small></span><p>Review every requirement and submit before the deadline.</p></li>
+            <li class="guide-countdown__final"><span class="guide-countdown__months">Go</span><p>Track the portal, prepare for interviews, and compare offers.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 5. Download: capa + o que vem no guia -->
+      <section class="guide-download" id="guide-download" aria-labelledby="guide-download-title">
+        <div class="container">
+          <div class="guide-download__card">
+            <div class="guide-download__cover" aria-hidden="true">
+              <div class="guide-cover">
+                <img class="guide-cover__logo" src="/assets/images/logo_transparente.png" alt="" width="160" height="160" decoding="async">
+                <span class="guide-cover__rule"></span>
+                <p class="guide-cover__title">Guia BRASSM para pós-graduação nos Estados Unidos e Canadá</p>
+                <p class="guide-cover__edition">1ª edição · Dezembro de 2026</p>
+              </div>
+            </div>
+            <div class="guide-download__copy">
+              <p class="guide-download__eyebrow">Free download · In Portuguese</p>
+              <h2 id="guide-download-title">Everything in one place.</h2>
+              <ul class="guide-download__list">
+                <li>A ready-to-use first email to potential advisors</li>
+                <li>Document and final application checklists</li>
+                <li>Funding terms explained, plus questions to ask</li>
+                <li>A glossary and curated links for every step</li>
+              </ul>
+              <div class="guide-download__actions">
+                <a class="guide-btn guide-btn--gold" href="/assets/docs/brassm-graduate-guide-1st-edition.pdf" download="BRASSM-Graduate-School-Guide-1st-Edition.pdf">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+                  Download PDF
+                </a>
+                <a class="guide-download__view" href="/assets/docs/brassm-graduate-guide-1st-edition.pdf" target="_blank" rel="noopener">View online<span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+              <p class="guide-download__meta">PDF · 18 pages · 608 KB. Requirements vary by program: always confirm on each university’s official website. Questions? <a href="mailto:brazilianscholarssm@gmail.com">brazilianscholarssm@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </div>
   </main>
 

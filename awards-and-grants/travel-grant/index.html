@@ -27,27 +27,31 @@
   <link rel="stylesheet" href="/css/responsive.css">
   <script type="module" src="/js/main.js"></script>
 </head>
-<body>
+<body class="soon-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="include-header" data-include="/components/header.html"></div>
 
   <main id="main">
-    <div class="page">
-      <section class="page__hero">
-        <div class="container">
-          <p class="page__kicker">Awards &amp; grants</p>
-          <h1>Conference Travel Grant.</h1>
-          <p class="page__intro">Helping members get in the room where ideas meet.</p>
+    <section class="soon" aria-labelledby="soon-title">
+      <div class="container soon__inner">
+        <div class="soon__mark" aria-hidden="true">
+          <svg class="soon__ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56"/></svg>
+          <svg class="soon__icon" viewBox="0 0 24 24"><path d="M2 16l20-8-6 13-3-6z"/><path d="M13 15l9-7"/></svg>
         </div>
-      </section>
-      <section class="page__content">
-        <div class="container">
-          <div class="page__column">
-            <p>Eligibility, application guidelines, and future deadlines for the Conference Travel Grant will be shared here.</p>
-          </div>
+        <p class="soon__kicker">Awards &amp; Grants</p>
+        <h1 id="soon-title">Conference Travel Grant</h1>
+        <p class="soon__status"><span class="soon__dot" aria-hidden="true"></span>Coming soon</p>
+        <p class="soon__text">This page is under construction. We're preparing this content to share with the BRASSM community.</p>
+        <p class="soon__line">Eligibility, application guidelines and deadlines for the travel grant will be published here.</p>
+        <div class="soon__actions">
+          <a class="soon__btn soon__btn--solid" href="/">Back to Home</a>
+          <a class="soon__btn soon__btn--ghost" href="/membership">Become a member</a>
         </div>
-      </section>
-    </div>
+        <p class="soon__follow">Want to know when it's live? Follow us on
+          <a href="https://instagram.com/brassm2025" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a> and
+          <a href="https://www.linkedin.com/company/brazilian-scholars-for-sport-management/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+    </section>
   </main>
 
   <div data-include="/components/footer.html"></div>

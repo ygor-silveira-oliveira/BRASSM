@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 894" width="1200" height="894" role="img" aria-labelledby="t">
+<title id="t">Ways to Participate: Community Affiliate vs BRASSM Member</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b3a32"/><stop offset="1" stop-color="#122b16"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="894" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="894" fill="#f7f6f1"/>
+<rect width="1200" height="118" fill="url(#g)"/>
+<circle cx="1140" cy="-40" r="140" fill="none" stroke="#e7cb70" stroke-opacity="0.18" stroke-width="2"/>
+<circle cx="1140" cy="-40" r="180" fill="none" stroke="#e7cb70" stroke-opacity="0.1" stroke-width="2"/>
+<text x="40" y="44" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3.5" fill="#e7cb70">BRASSM · MEMBERSHIP</text>
+<text x="40" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#f7f6f1">Ways to Participate</text>
+<rect x="440" y="74" width="56" height="4" rx="2" fill="#e7cb70"/>
+<rect x="250" y="134" width="450" height="734" rx="20" fill="#ffffff" stroke="#e6e1d2"/>
+<rect x="724" y="134" width="436" height="734" rx="20" fill="#142c26"/>
+<clipPath id="mc"><rect x="724" y="134" width="436" height="734" rx="20"/></clipPath>
+<rect x="724" y="134" width="436" height="6" fill="#e7cb70" clip-path="url(#mc)"/>
+<text x="40" y="172" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2" fill="#7a857f">FEATURE</text>
+<text x="276" y="162" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#16630c">FREE · OPEN</text>
+<text x="276" y="188" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#142c26">Community Affiliate</text>
+<text x="750" y="162" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#e7cb70">★ FULL MEMBERSHIP</text>
+<text x="750" y="188" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#f7f6f1">BRASSM Member</text>
+<line x1="40" y1="202" x2="230" y2="202" stroke="#142c26" stroke-width="2"/>
+<line x1="276" y1="202" x2="674" y2="202" stroke="#142c26" stroke-width="2"/>
+<line x1="750" y1="202" x2="1134" y2="202" stroke="#e7cb70" stroke-width="2"/>
+<text x="40" y="237" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Who it’s for</text>
+<text x="276" y="237" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#24332d">Prospective students, Brazilian scholars,</text>
+<text x="276" y="263" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#24332d">and anyone interested in Sport Management</text>
+<text x="750" y="237" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">Brazilians in graduate Sport Management</text>
+<text x="750" y="263" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">programs (Master’s/PhD) or faculty in the</text>
+<text x="750" y="289" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">U.S. or Canada</text>
+<line x1="40" y1="310" x2="230" y2="310" stroke="#d8d2bf"/>
+<line x1="276" y1="310" x2="674" y2="310" stroke="#e6e1d2"/>
+<line x1="750" y1="310" x2="1134" y2="310" stroke="#e7cb70" stroke-opacity="0.28"/>
+<text x="40" y="345" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Events</text>
+<text x="276" y="345" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#24332d">Access to select public events and sessions</text>
+<text x="276" y="371" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-style="italic" fill="#5b6b63">(limited access)</text>
+<text x="750" y="345" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">Full access to all events, workshops,</text>
+<text x="750" y="371" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">and general meetings</text>
+<line x1="40" y1="392" x2="230" y2="392" stroke="#d8d2bf"/>
+<line x1="276" y1="392" x2="674" y2="392" stroke="#e6e1d2"/>
+<line x1="750" y1="392" x2="1134" y2="392" stroke="#e7cb70" stroke-opacity="0.28"/>
+<text x="40" y="427" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Community</text>
+<text x="40" y="453" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">&amp; Groups</text>
+<text x="276" y="427" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#24332d">Access to the open WhatsApp community</text>
+<text x="276" y="453" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#24332d">group</text>
+<text x="276" y="479" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-style="italic" fill="#5b6b63">(general info, limited posting access)</text>
+<text x="750" y="427" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">Full access to member-only groups with</text>
+<text x="750" y="453" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">expanded perks, open discussion,</text>
+<text x="750" y="479" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">and flexibility</text>
+<line x1="40" y1="500" x2="230" y2="500" stroke="#d8d2bf"/>
+<line x1="276" y1="500" x2="674" y2="500" stroke="#e6e1d2"/>
+<line x1="750" y1="500" x2="1134" y2="500" stroke="#e7cb70" stroke-opacity="0.28"/>
+<text x="40" y="535" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Governance</text>
+<text x="40" y="561" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">&amp; Voting</text>
+<text x="276" y="535" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#24332d">—</text>
+<text x="750" y="535" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">Vote on Board elections, bylaws/statutes,</text>
+<text x="750" y="561" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">strategic plans, and key initiatives</text>
+<line x1="40" y1="582" x2="230" y2="582" stroke="#d8d2bf"/>
+<line x1="276" y1="582" x2="674" y2="582" stroke="#e6e1d2"/>
+<line x1="750" y1="582" x2="1134" y2="582" stroke="#e7cb70" stroke-opacity="0.28"/>
+<text x="40" y="617" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Exclusive</text>
+<text x="40" y="643" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Resources</text>
+<text x="276" y="617" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#24332d">Public guides &amp; resources</text>
+<text x="750" y="617" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">Access to exclusive documents (e.g., Strategic</text>
+<text x="750" y="643" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">Plan, meeting minutes, internal materials)</text>
+<line x1="40" y1="664" x2="230" y2="664" stroke="#d8d2bf"/>
+<line x1="276" y1="664" x2="674" y2="664" stroke="#e6e1d2"/>
+<line x1="750" y1="664" x2="1134" y2="664" stroke="#e7cb70" stroke-opacity="0.28"/>
+<text x="40" y="699" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Fees</text>
+<text x="276" y="699" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#24332d">Free</text>
+<text x="750" y="699" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" fill="#f7f6f1">No fees currently</text>
+<text x="750" y="725" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-style="italic" fill="#d9d3bd">(small membership fees expected</text>
+<text x="750" y="751" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-style="italic" fill="#d9d3bd">in the future)</text>
+<line x1="40" y1="772" x2="230" y2="772" stroke="#d8d2bf"/>
+<line x1="276" y1="772" x2="674" y2="772" stroke="#e6e1d2"/>
+<line x1="750" y1="772" x2="1134" y2="772" stroke="#e7cb70" stroke-opacity="0.28"/>
+<text x="40" y="807" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Current</text>
+<text x="40" y="833" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="19" font-weight="700" fill="#142c26">Status</text>
+<rect x="276" y="788" width="164" height="40" rx="20" fill="none" stroke="#16630c" stroke-width="1.5"/>
+<circle cx="297" cy="808" r="5" fill="#16630c"/>
+<text x="311" y="814" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="18" font-weight="600" fill="#16630c">Open to join</text>
+<rect x="750" y="788" width="318" height="40" rx="20" fill="#e7cb70"/>
+<text x="770" y="814" font-family="'Segoe UI', 'Source Sans 3', Arial, sans-serif" font-size="18" font-weight="700" fill="#142c26">Expression of interest open now</text>
+</g>
+</svg>

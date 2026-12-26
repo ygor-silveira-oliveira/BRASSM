@@ -27,27 +27,31 @@
   <link rel="stylesheet" href="/css/responsive.css">
   <script type="module" src="/js/main.js"></script>
 </head>
-<body>
+<body class="soon-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="include-header" data-include="/components/header.html"></div>
 
   <main id="main">
-    <div class="page">
-      <section class="page__hero">
-        <div class="container">
-          <p class="page__kicker">Awards &amp; grants</p>
-          <h1>Grad School Application Grant.</h1>
-          <p class="page__intro">Encouragement and support for the next generation of scholars.</p>
+    <section class="soon" aria-labelledby="soon-title">
+      <div class="container soon__inner">
+        <div class="soon__mark" aria-hidden="true">
+          <svg class="soon__ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56"/></svg>
+          <svg class="soon__icon" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v6"/></svg>
         </div>
-      </section>
-      <section class="page__content">
-        <div class="container">
-          <div class="page__column">
-            <p>Information about the Grad School Application Grant will be available here as the program is finalized.</p>
-          </div>
+        <p class="soon__kicker">Awards &amp; Grants</p>
+        <h1 id="soon-title">Grad School Application Grant</h1>
+        <p class="soon__status"><span class="soon__dot" aria-hidden="true"></span>Coming soon</p>
+        <p class="soon__text">This page is under construction. We're preparing this content to share with the BRASSM community.</p>
+        <p class="soon__line">Eligibility, award details and how to apply are being finalized.</p>
+        <div class="soon__actions">
+          <a class="soon__btn soon__btn--solid" href="/">Back to Home</a>
+          <a class="soon__btn soon__btn--ghost" href="/initiatives/graduate-school-application-guide">Read the application guide</a>
         </div>
-      </section>
-    </div>
+        <p class="soon__follow">Want to know when it's live? Follow us on
+          <a href="https://instagram.com/brassm2025" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a> and
+          <a href="https://www.linkedin.com/company/brazilian-scholars-for-sport-management/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+    </section>
   </main>
 
   <div data-include="/components/footer.html"></div>

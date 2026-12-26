@@ -27,3 +27,20 @@ export function initBoardMotion() {
   preference.addEventListener('change', syncMotion);
   syncMotion();
 }
+
+/** Scroll arrow: hidden for good as soon as the visitor starts scrolling. */
+export function initBoardScrollCue() {
+  const cue = document.querySelector('.board-scroll-cue');
+  if (!cue) return;
+  const hide = () => {
+    if (window.scrollY < 24) return;
+    cue.classList.add('is-hidden');
+    window.removeEventListener('scroll', hide);
+  };
+  window.addEventListener('scroll', hide, { passive: true });
+  hide();
+  cue.addEventListener('click', () => {
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollBy({ top: window.innerHeight * 0.7, behavior: smooth ? 'smooth' : 'auto' });
+  });
+}

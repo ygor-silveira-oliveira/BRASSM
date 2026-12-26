@@ -43,3 +43,44 @@ export function initHistoryMotion() {
     targets.forEach((target) => target.classList.remove('history-entered'));
   });
 }
+
+// Solid green between the hero content and the start of its fade (see .history-hero in components.css).
+const FADE_GAP = 0;
+
+/**
+ * Floating scroll button: hidden once the story section is on screen, and
+ * switched to dark text while it sits over the light end of the hero's fade.
+ */
+export function initHistoryScrollCue() {
+  const cue = document.querySelector('.history-scroll-cue');
+  const story = document.querySelector('#our-story');
+  const hero = document.querySelector('.history-hero');
+  if (!cue || !story || !hero) return;
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      cue.classList.toggle('is-hidden', entry.isIntersecting || entry.boundingClientRect.top < 0);
+    }, { rootMargin: '0px 0px -25% 0px' });
+    observer.observe(story);
+  }
+
+  let frame = null;
+  function updateTone() {
+    frame = null;
+    const fade = Math.max(0, (parseFloat(getComputedStyle(hero).paddingBottom) || 0) - FADE_GAP);
+    const heroBottom = hero.getBoundingClientRect().bottom;
+    const cueRect = cue.getBoundingClientRect();
+    const cueMiddle = cueRect.top + cueRect.height / 2;
+    // From ~38% into the (eased) fade, dark text already contrasts better than light text.
+    cue.classList.toggle('is-on-light', cueMiddle > heroBottom - fade * 0.62);
+  }
+  function scheduleTone() {
+    if (frame === null) frame = requestAnimationFrame(updateTone);
+  }
+  window.addEventListener('scroll', scheduleTone, { passive: true });
+  window.addEventListener('resize', scheduleTone);
+  // The hero's height settles only after fonts and images load.
+  if ('ResizeObserver' in window) new ResizeObserver(scheduleTone).observe(hero);
+  window.addEventListener('load', scheduleTone);
+  updateTone();
+}
