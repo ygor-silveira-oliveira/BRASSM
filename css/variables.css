@@ -11,7 +11,6 @@
   /* Backgrounds & Surfaces */
   --color-background: #ffffff;
   --color-surface: #f8f9fa;
-  --color-surface-secondary: #f0f1f3;
 
   /* Text */
   --color-text: #1a1a1a;
@@ -43,10 +42,8 @@
   /* Border Radius */
   --radius-sm: 4px;
   --radius-md: 8px;
-  --radius-lg: 12px;
 
   /* Transitions */
   --transition-fast: 150ms ease-in-out;
   --transition-base: 300ms ease-in-out;
-  --transition-slow: 500ms ease-in-out;
 }

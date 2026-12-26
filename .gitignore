@@ -1,3 +1,26 @@
+# Sistema operacional
 .DS_Store
-node_modules
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Dependências e logs
+node_modules/
 *.log
+
+# Segredos e configurações locais (nunca versionar)
+.env
+.env.*
+*.pem
+*.key
+
+# Netlify CLI (estado local do deploy)
+.netlify/
+
+# Relatórios de segurança gerados localmente
+CLAUDE-SECURITY-*/

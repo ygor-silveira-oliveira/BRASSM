@@ -26,7 +26,7 @@ export const members = [
     university: "",
     description:
       "Doctoral candidate in Sport Management at the University of Florida. His research explores youth development through sport, equity, representation, and safety through mega-event legacies",
-    linkedin: "http://linkedin.com/in/williamfsantana1/",
+    linkedin: "https://www.linkedin.com/in/williamfsantana1/",
     email: "wf.santana@ufl.edu",
     image: "/assets/images/members/vice.png",
   },

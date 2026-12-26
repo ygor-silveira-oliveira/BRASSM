@@ -83,55 +83,6 @@ section {
   padding: var(--space-2xl) 0;
 }
 
-section.section--narrow {
-  padding: var(--space-xl) 0;
-}
-
-/* Grid */
-.grid {
-  display: grid;
-  gap: var(--space-lg);
-  width: 100%;
-}
-
-.grid--2 {
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-}
-
-.grid--3 {
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-}
-
-@media (min-width: 768px) {
-  .grid--2 {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .grid--3 {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-/* Flexbox */
-.flex {
-  display: flex;
-  gap: var(--space-md);
-}
-
-.flex--column {
-  flex-direction: column;
-}
-
-.flex--center {
-  align-items: center;
-  justify-content: center;
-}
-
-.flex--between {
-  justify-content: space-between;
-  align-items: center;
-}
-
 /* Visibility */
 .sr-only {
   position: absolute;
@@ -175,4 +126,10 @@ button:focus-visible,
 a:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 4px;
+}
+
+/* Aviso exibido só sem JavaScript (antes era um style inline; a CSP bloqueia estilos inline) */
+.noscript-msg {
+  padding: 24px;
+  text-align: center;
 }

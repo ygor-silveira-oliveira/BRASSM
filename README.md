@@ -19,12 +19,13 @@ python3 -m http.server 8000
 
 ```
 BRASSM/
-├── index.html                  Home (só o "esqueleto"; as seções vêm de components/home/)
+├── index.html                  Home (só o "esqueleto"; as seções vêm de components/home/sections.html)
 ├── <rota>/index.html           Uma pasta por página interna (about, history, board-members, conference/2026, ...)
-├── 404.html                    Página não encontrada (a Vercel a usa automaticamente)
+├── 404.html                    Página não encontrada (a Netlify a usa automaticamente)
+├── netlify.toml                Deploy na Netlify e cabeçalhos de segurança
 ├── site.webmanifest
 ├── assets/
-│   ├── images/                 hero/, members/, logos
+│   ├── images/                 hero/, carousel/, members/, logo
 │   └── icons/                  favicons e ícones do manifest
 ├── css/
 │   ├── variables.css           Tokens de design (cores, espaçamentos, raios, transições)
@@ -33,12 +34,12 @@ BRASSM/
 │   └── responsive.css          Ajustes responsivos globais (tokens, h1/h2, seções)
 ├── components/
 │   ├── header.html · footer.html · board-members.html
-│   └── home/                   hero, intro, history, conference, initiatives, partners, membership
+│   └── home/                   sections.html (todas as seções da Home)
 └── js/
     ├── main.js                 Ponto de entrada (type="module", carregado com defer implícito)
     ├── components/             header.js (menu mobile/submenus) · footer.js (ano) · board-members.js (cards)
     ├── data/members.js         Dados do Board Members
-    └── utils/                  include.js (carrega componentes) · analytics.js (Vercel, só em produção)
+    └── utils/                  include.js (carrega componentes)
 ```
 
 ## Como funciona
@@ -58,13 +59,24 @@ BRASSM/
 
 **Mudar cores/espaçamentos:** `css/variables.css`.
 
-## Deploy (Vercel)
+## Deploy (Netlify)
 
-Site 100% estático: sem comando de build e sem diretório de saída (deploy da raiz).
-Para as métricas, ative **Web Analytics** no painel da Vercel — o script (`/_vercel/insights/script.js`) só é carregado fora de `localhost`.
+Site 100% estático: sem comando de build, publicado da raiz. As configurações estão em `netlify.toml`.
+Ao criar o site na Netlify, deixe **Build command** vazio e **Publish directory** como `.`.
+Para métricas, use o **Netlify Analytics** (pago, roda no servidor e não precisa de script no site).
+
+## Segurança
+
+- **Cabeçalhos HTTP** (`netlify.toml`): HSTS, `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy` e
+  `Permissions-Policy` em todas as respostas. Imagens e ícones (inclusive SVGs) recebem uma CSP própria, sem scripts.
+- **Content-Security-Policy das páginas:** fica numa `<meta http-equiv="Content-Security-Policy">` no `<head>` de cada HTML
+  e só permite scripts do próprio site, CSS do site e do Google Fonts, e imagens locais.
+- **Ao editar:** não use `<script>` inline, atributos como `onclick=` nem `style="..."` (a CSP bloqueia); coloque
+  JS em `js/` e estilos em `css/`. Imagens precisam estar em `assets/` (imagens de outros domínios são bloqueadas).
+  Se precisar de um serviço externo novo (vídeo, mapa, formulário embutido), libere o domínio na `<meta>` de todas as páginas.
+- **Página nova:** copie a `<meta>` da CSP junto com o restante do `<head>`.
 
 ## Pendências conhecidas
 
 - **Open Graph:** `og:image` usa `https://brassm.org/...` (domínio assumido). Se o domínio final for outro, faça uma busca e troque nos `.html`.
-- **Foto da seção "Our history"** (`components/home/history.html`) continua vindo do Unsplash. Baixe-a para `assets/images/` para não depender de rede externa.
-- `assets/icons/favicon.svg` (194 KB, embute JPEGs), `assets/icons/logo.ico` e `assets/images/logo_maior.jpeg` vieram do projeto original; os dois últimos não são usados.
+- `assets/icons/favicon.svg` (194 KB) embute JPEGs; vale trocar por um SVG vetorial mais leve.

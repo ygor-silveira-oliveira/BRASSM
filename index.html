@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BRASSM - Brazilian Scholars for Sport Management</title>
   <meta name="description" content="A community of Brazilian scholars and professionals in Sport Management in the United States">
@@ -40,6 +41,6 @@
   </main>
 
   <div data-include="/components/footer.html"></div>
-  <noscript><p style="padding:24px;text-align:center">JavaScript is required to load the navigation and page sections of this site.</p></noscript>
+  <noscript><p class="noscript-msg">JavaScript is required to load the navigation and page sections of this site.</p></noscript>
 </body>
 </html>

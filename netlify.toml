@@ -1,0 +1,29 @@
+# Netlify: site estático publicado da raiz, sem comando de build.
+# A Netlify usa o /404.html automaticamente para rotas que não existem.
+[build]
+  publish = "."
+
+# Cabeçalhos de segurança para todas as respostas.
+# A Content-Security-Policy das páginas fica numa <meta> dentro de cada HTML.
+# Aqui ela não entra em "/*", porque a Netlify pode juntar os valores de regras
+# que se sobrepõem, e isso quebraria a política dos SVGs abaixo.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()"
+    Cross-Origin-Opener-Policy = "same-origin"
+
+# Imagens e ícones (inclui os SVGs): estilos internos liberados, nenhum script.
+[[headers]]
+  for = "/assets/images/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; sandbox"
+
+[[headers]]
+  for = "/assets/icons/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; sandbox"

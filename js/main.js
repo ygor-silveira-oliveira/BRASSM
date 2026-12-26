@@ -1,5 +1,4 @@
 import { loadIncludes } from './utils/include.js';
-import { loadAnalytics } from './utils/analytics.js';
 import { initHeader } from './components/header.js';
 import { initFooter } from './components/footer.js';
 import { initBoardMembers } from './components/board-members.js';
@@ -31,9 +30,6 @@ async function init() {
 
   // Animações globais por último: precisa do conteúdo já montado
   initSiteMotion();
-
-  // 3. Métricas (somente em produção)
-  loadAnalytics();
 }
 
 // Scripts type="module" já são deferidos: o DOM está pronto aqui.
