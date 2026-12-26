@@ -67,14 +67,14 @@ Para métricas, use o **Netlify Analytics** (pago, roda no servidor e não preci
 
 ## Segurança
 
-- **Cabeçalhos HTTP** (`netlify.toml`): HSTS, `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy` e
-  `Permissions-Policy` em todas as respostas. Imagens e ícones (inclusive SVGs) recebem uma CSP própria, sem scripts.
-- **Content-Security-Policy das páginas:** fica numa `<meta http-equiv="Content-Security-Policy">` no `<head>` de cada HTML
-  e só permite scripts do próprio site, CSS do site e do Google Fonts, e imagens locais.
+- **Cabeçalhos HTTP** (`netlify.toml`, valem para todas as respostas): Content-Security-Policy, HSTS,
+  `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy` e `Permissions-Policy`. Confira em securityheaders.com.
+- **Content-Security-Policy:** só permite scripts do próprio site, CSS do site e do Google Fonts, e imagens locais.
+  Como é um cabeçalho da Netlify, ela não existe no servidor local (`python -m http.server`).
 - **Ao editar:** não use `<script>` inline, atributos como `onclick=` nem `style="..."` (a CSP bloqueia); coloque
   JS em `js/` e estilos em `css/`. Imagens precisam estar em `assets/` (imagens de outros domínios são bloqueadas).
-  Se precisar de um serviço externo novo (vídeo, mapa, formulário embutido), libere o domínio na `<meta>` de todas as páginas.
-- **Página nova:** copie a `<meta>` da CSP junto com o restante do `<head>`.
+  Se precisar de um serviço externo novo (vídeo, mapa, formulário embutido), libere o domínio na CSP do `netlify.toml`.
+- **favicon.svg:** o `<style>` interno dele é liberado por hash na CSP. Se esse trecho mudar, gere o novo hash.
 
 ## Pendências conhecidas
 
