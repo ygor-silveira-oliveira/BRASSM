@@ -10,6 +10,7 @@ import { initHistoryCarousel } from './components/history-carousel.js';
 import { initAgmCountdown } from './components/agm-countdown.js';
 import { initGuideFinder } from './components/guide-finder.js';
 import { initMembershipLightbox } from './components/membership-lightbox.js';
+import { initSiteMotion } from './components/site-motion.js';
 
 async function init() {
   // 1. Injeta header, footer e seções (todos os fetch rodam em paralelo)
@@ -27,6 +28,9 @@ async function init() {
   initAgmCountdown();
   initGuideFinder();
   initMembershipLightbox();
+
+  // Animações globais por último: precisa do conteúdo já montado
+  initSiteMotion();
 
   // 3. Métricas (somente em produção)
   loadAnalytics();

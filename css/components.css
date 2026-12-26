@@ -1564,6 +1564,10 @@
 
 /* Hero branco compacto: só a altura do texto, para a seção verde do Board
    já aparecer na primeira tela. */
+.board-page .page__hero h1 {
+  font-size: clamp(2.4rem, 4.2vw, 3.9rem);
+}
+
 .board-page .page__hero {
   background: #ffffff;
   border-bottom: 0;
@@ -2113,12 +2117,13 @@
   align-items: center;
 }
 .plan-intro h1 {
-  font-size: var(--page-title-size);
+  color: #1a1a1a;
+  font-size: clamp(2.4rem, 4.2vw, 3.9rem);
   letter-spacing: -0.04em;
 }
 .plan-intro h1 span {
   display: block;
-  color: #16630c;
+  color: inherit;
 }
 .plan-intro__lead {
   color: #16630c;
@@ -2449,14 +2454,15 @@
   align-items: center;
 }
 .agm-intro h1 {
-  font-size: var(--page-title-size);
+  color: #1a1a1a;
+  font-size: clamp(2.4rem, 4.2vw, 3.9rem);
   letter-spacing: -0.04em;
   line-height: 1.05;
   margin-bottom: 24px;
 }
 .agm-intro h1 span {
   display: block;
-  color: #16630c;
+  color: inherit;
 }
 .agm-intro__lead {
   color: #16630c;
@@ -2872,7 +2878,9 @@
     grid-template-columns: minmax(0, 1fr);
   }
   .agm-ticket {
+    width: 100%;
     max-width: 560px;
+    margin-inline: auto;
   }
   .agm-road__steps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -4357,5 +4365,427 @@ html.has-lightbox {
   .member-path:hover {
     transition: none;
     transform: none;
+  }
+}
+
+/* ==========================================================================
+   Site motion: animações modernas globais (js/components/site-motion.js)
+   Estados ocultos só existem quando o JS liga html.m-motion, então sem JS
+   ou com "reduzir movimento" o conteúdo aparece normalmente.
+   ========================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  /* Transição suave entre páginas (navegadores com View Transitions) */
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root) {
+    animation: m-vt-out 0.28s ease both;
+  }
+
+  ::view-transition-new(root) {
+    animation: m-vt-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  /* Revelação de blocos */
+  html.m-motion .m-reveal {
+    opacity: 0;
+  }
+
+  .m-in.m-reveal--up {
+    animation: m-up 0.95s cubic-bezier(0.22, 1, 0.36, 1) var(--m-delay, 0ms) backwards;
+  }
+
+  .m-in.m-reveal--zoom {
+    animation: m-zoom 1.2s cubic-bezier(0.22, 1, 0.36, 1) var(--m-delay, 0ms) backwards;
+  }
+
+  /* Títulos palavra por palavra */
+  .m-split .m-word {
+    display: inline-block;
+    padding-bottom: 0.16em;
+    margin-bottom: -0.16em;
+    clip-path: inset(-0.6em -0.3em 0 -0.3em);
+  }
+
+  .m-split .m-word__inner {
+    display: inline-block;
+  }
+
+  html.m-motion .m-split:not(.m-words-in) .m-word__inner {
+    translate: 0 118%;
+  }
+
+  .m-words-in .m-word__inner {
+    animation: m-word 0.9s cubic-bezier(0.22, 1, 0.36, 1)
+      calc(var(--m-delay, 0ms) + min(var(--i), 14) * 55ms) backwards;
+  }
+
+  .m-split.m-done .m-word__inner {
+    animation: none;
+    translate: none;
+  }
+
+  /* Objetos flutuantes */
+  .m-has-orbs {
+    isolation: isolate;
+    overflow: clip;
+  }
+
+  .m-orbs {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    translate: 0 var(--m-par, 0px);
+  }
+
+  .m-orbs--flip {
+    transform: scaleX(-1);
+  }
+
+  .m-orb {
+    position: absolute;
+    border-radius: 50%;
+    will-change: transform;
+  }
+
+  .m-orb--a {
+    top: -14%;
+    right: -8%;
+    width: clamp(280px, 34vw, 520px);
+    aspect-ratio: 1;
+    animation: m-float-a 18s ease-in-out infinite alternate;
+  }
+
+  .m-orb--b {
+    bottom: -18%;
+    left: -10%;
+    width: clamp(240px, 28vw, 420px);
+    aspect-ratio: 1;
+    animation: m-float-b 22s ease-in-out infinite alternate;
+  }
+
+  .m-orbs--dark .m-orb--a {
+    background: radial-gradient(circle, rgba(231, 203, 112, 0.22), transparent 65%);
+  }
+
+  .m-orbs--dark .m-orb--b {
+    background: radial-gradient(circle, rgba(46, 140, 90, 0.28), transparent 65%);
+  }
+
+  .m-orbs--light .m-orb--a {
+    background: radial-gradient(circle, rgba(231, 203, 112, 0.24), transparent 65%);
+  }
+
+  .m-orbs--light .m-orb--b {
+    background: radial-gradient(circle, rgba(22, 99, 12, 0.08), transparent 65%);
+  }
+
+  .m-ring {
+    position: absolute;
+    right: 7%;
+    bottom: 10%;
+    width: clamp(120px, 14vw, 200px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px dashed rgba(20, 44, 38, 0.12);
+    animation: m-spin 40s linear infinite;
+  }
+
+  .m-orbs--dark .m-ring {
+    border-color: rgba(231, 203, 112, 0.22);
+  }
+
+  .m-ring::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: calc(50% - 5px);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #e7cb70;
+    box-shadow: 0 0 16px rgba(231, 203, 112, 0.7);
+  }
+
+  /* Barra de progresso de leitura */
+  .m-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 3px;
+    background: linear-gradient(90deg, #b0912f, #e7cb70);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    pointer-events: none;
+  }
+
+  .site-header {
+    transition: box-shadow 0.3s ease;
+  }
+
+  .site-header.is-scrolled {
+    box-shadow: 0 10px 30px rgba(20, 44, 38, 0.08);
+  }
+
+  /* Inclinação 3D */
+  .m-tilt {
+    transform: perspective(1100px) rotateX(var(--m-rx, 0deg)) rotateY(var(--m-ry, 0deg));
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@keyframes m-up {
+  from {
+    opacity: 0;
+    translate: 0 36px;
+    filter: blur(6px);
+  }
+}
+
+@keyframes m-zoom {
+  from {
+    opacity: 0;
+    scale: 0.94;
+    filter: blur(8px);
+  }
+}
+
+@keyframes m-word {
+  from {
+    translate: 0 118%;
+  }
+}
+
+@keyframes m-float-a {
+  to {
+    transform: translate3d(-60px, 40px, 0) scale(1.12);
+  }
+}
+
+@keyframes m-float-b {
+  to {
+    transform: translate3d(70px, -50px, 0) scale(0.92);
+  }
+}
+
+@keyframes m-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes m-vt-out {
+  to {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes m-vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+/* ==========================================================================
+   Responsividade: celular (≤ 640px)
+   Cabeçalhos de página e de seção centralizados e alinhados; textos longos
+   dentro de cards continuam alinhados à esquerda para facilitar a leitura.
+   ========================================================================== */
+@media (max-width: 640px) {
+  /* Aberturas das páginas */
+  .page__hero .container,
+  .history-hero__content,
+  .statute-intro__copy,
+  .plan-intro__copy,
+  .agm-intro__copy,
+  .membership-hero__content {
+    text-align: center;
+  }
+
+  .page__hero h1,
+  .page__intro,
+  .history-hero__content h1,
+  .history-hero__intro,
+  .statute-intro__copy > *,
+  .plan-intro__copy > *,
+  .agm-intro__copy > * {
+    margin-inline: auto;
+  }
+
+  .history-hero__content h1,
+  .statute-intro h1,
+  .plan-intro h1,
+  .agm-intro h1,
+  .membership-hero .membership-hero__content h1,
+  .page__hero h1 {
+    text-wrap: balance;
+  }
+
+  .membership-hero__actions,
+  .guide-download__actions,
+  .agm-members__actions,
+  .statute-request__actions,
+  .soon__actions {
+    justify-content: center;
+  }
+
+  /* Legendas e capas */
+  .statute-intro__visual,
+  .plan-intro__cover {
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  /* Cabeçalhos de seção */
+  .agm-heading,
+  .agm-guest__copy,
+  .guide-contents__heading,
+  .guide-countdown__heading,
+  .guide-finder__copy,
+  .guide-download__copy,
+  .history-story__heading,
+  .plan-section__heading,
+  .statute-overview__heading,
+  .member-elig__head,
+  .member-next__intro > div:first-child,
+  .plan-statements {
+    text-align: center;
+  }
+
+  .agm-heading > *,
+  .guide-contents__heading > *,
+  .guide-countdown__heading > *,
+  .history-story__heading > *,
+  .plan-section__heading > *,
+  .statute-overview__heading > * {
+    margin-inline: auto;
+  }
+
+  .agm-heading h2,
+  .guide-contents__heading h2,
+  .guide-countdown__heading h2,
+  .guide-finder__copy h2,
+  .guide-download__copy h2,
+  .history-story__heading h2,
+  .plan-section__heading h2,
+  .statute-overview__heading h2,
+  .member-elig h2,
+  .member-next h2 {
+    text-wrap: balance;
+  }
+
+  .guide-contents__tip {
+    text-align: left;
+  }
+
+  .guide-download__list {
+    text-align: left;
+    max-width: 32ch;
+    margin-inline: auto;
+  }
+
+  .guide-download__actions {
+    align-items: center;
+  }
+
+  .guide-finder__options {
+    justify-content: center;
+  }
+
+  /* Rota BR → CA/US: cabe inteira, com os rótulos dentro da tela */
+  .guide-route {
+    width: 78%;
+    margin-inline: auto;
+  }
+
+  /* Board: todos os membros no mesmo formato, centralizados */
+  .board-card,
+  .board-card:not(.board-card--leadership) {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .board-card__figure,
+  .board-card:not(.board-card--leadership) .board-card__figure {
+    width: 150px;
+    max-width: 150px;
+  }
+
+  .board-card__body {
+    align-items: center;
+  }
+
+  .board-card--leadership .board-card__description {
+    margin-inline: auto;
+  }
+
+  .board-card__links {
+    margin: 14px 0 0;
+    justify-content: center;
+  }
+
+  /* Rodapé centralizado */
+  .site-footer__content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-xl) var(--space-md);
+    text-align: center;
+  }
+
+  .site-footer__section {
+    align-items: center;
+  }
+
+  .site-footer__brand {
+    grid-column: 1 / -1;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .site-footer__brand-copy {
+    align-items: center;
+  }
+
+  .site-footer__tagline {
+    max-width: 32ch;
+  }
+
+  .site-footer__section.site-footer__contact {
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+}
+
+/* ==========================================================================
+   Responsividade: telas grandes
+   Em monitores Full HD+ e 2K/4K o conteúdo cresce junto, para não ficar
+   pequeno e perdido no meio da tela.
+   ========================================================================== */
+@media (min-width: 1800px) {
+  :root {
+    --container-max-width: 1360px;
+    --container-padding: 32px;
+  }
+
+  html {
+    font-size: 106.25%; /* 17px */
+  }
+}
+
+@media (min-width: 2300px) {
+  :root {
+    --container-max-width: 1560px;
+    --container-padding: 40px;
+  }
+
+  html {
+    font-size: 118.75%; /* 19px */
   }
 }
