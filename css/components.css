@@ -2369,16 +2369,23 @@
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.16em;
+  text-align: center;
   text-transform: uppercase;
 }
 .agm-ticket__code {
   margin: 0;
   color: #f3f1e9;
   font-family: var(--font-serif);
-  font-size: clamp(3.5rem, 7vw, 5.25rem);
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
   font-weight: 700;
-  line-height: 0.95;
-  letter-spacing: 0.02em;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+/* "Annual General" numa linha e "Meeting 2027" na outra */
+.agm-ticket__code span {
+  display: block;
+  white-space: nowrap;
 }
 .agm-ticket__city {
   margin: 8px 0 26px;
